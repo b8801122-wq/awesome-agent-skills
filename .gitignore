@@ -1,6 +1,6 @@
-skills
-skills/downloads/
-scripts/__pycache__/
-scripts/download-skills.py
 .DS_Store
-.claude/
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
